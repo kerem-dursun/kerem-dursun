@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi there, I'm Kerem Dursun! 👋
 
-<!--
-**kerem-dursun/kerem-dursun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Computer Science student at **Istanbul Arel University**, passionate about building robust backend systems, modern web interfaces, and eventually, creating immersive gaming experiences.
 
-Here are some ideas to get you started:
+### 🚀 About Me
+- 🎓 Currently pursuing my degree at Istanbul Arel University.
+- 💻 Experienced in a wide range of programming languages and frameworks.
+- 🎮 Aspiring Game Developer – working towards my dream of building a unique game.
+- 🛠️ Constant learner, focused on writing clean and efficient code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Skills
+- **Proficient in:** `Java`, `C#`, `HTML/CSS`
+- **Hands-on Experience:** `Go`, `JavaScript`, `Python`, `C`
+- **Databases:** `SQL`, `MongoDB`
+- **Exploring:** `Unity` (Game Development)
+
+### 📈 Current Projects & Goals
+- **Event API Projects:** Developing scalable backend services using Go and modern databases.
+- **Game Dev Journey:** Diving deeper into Unity to bring my game ideas to life.
+- **System Architecture:** Exploring how to optimize workflows using WSL and Docker environments.
+
+### 📫 Let's Connect
+- **Email:** [dursun.kerem.2005@gmail.com]
